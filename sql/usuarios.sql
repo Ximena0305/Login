@@ -1,0 +1,6 @@
+CREATE TABLE usuarios 
+(
+id_usuarios INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(50) UNIQUE NOT NULL,
+contrasegna VARCHAR(200) NOT null
+)
